@@ -33,7 +33,7 @@ function App() {
 
   return (
     <div className="App">
-      <GlobalScrollbarStyles />
+      {/* <GlobalScrollbarStyles /> */}
       <AnimatedRoutes />
     </div>
   );
